@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch & Hugging Face Checkpoints / Output Models
+./lora_fortune_teller_colab/
+./tarot_lora_adapter/
+*.bin
+*.safetensors
+*.pt
+*.pth
+checkpoint-*/
+
+# Environment & IDE
+.venv/
+env/
+venv/
+ENV/
+.idea/
+.vscode/
+
+# Jupyter & Colab Checkpoints
+.ipynb_checkpoints/
+
+# Operating System Files
+.DS_Store
+Thumbs.db

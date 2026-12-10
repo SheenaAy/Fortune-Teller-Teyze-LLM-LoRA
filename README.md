@@ -1,13 +1,13 @@
 # Mystical Fortune Teller: Modular RAG & LoRA Fine-Tuned Llama 3 8B Assistant
 
-> **Academic Final Project Submission**  
-> **Course**: Custom LLMs & Retrieval-Augmented Generation  
+> **Project by Shaheen, MS-AI and Intelligent Systems, Atlas University, Turkey
+> **Custom LLMs & Retrieval-Augmented Generation (RAG) Project
 > **Architecture**: Modular RAG (Sentence-Transformers Vector Index) + Fine-Tuned QLoRA Generator (Llama 3 8B Instruct)  
 > **Interface**: Interactive Gradio Chat GUI  
 
 ---
 
-## 📌 1. Project Abstract & Motivation
+## 📌 1.Overview
 
 Standard Large Language Models (LLMs) often struggle with domain-specific tasks where factual accuracy and specialized persona delivery must coexist. In fortune-telling and tarot readings, a naive model either hallucinating card attributes or generating dry, generic explanations fails to provide an engaging user experience.
 

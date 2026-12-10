@@ -1,9 +1,9 @@
 # Mystical Fortune Teller: Modular RAG & LoRA Fine-Tuned Llama 3 8B Assistant
 
-> **Project by Shaheen, MS-AI and Intelligent Systems, Atlas University, Turkey
-> **Custom LLMs & Retrieval-Augmented Generation (RAG) Project
-> **Architecture**: Modular RAG (Sentence-Transformers Vector Index) + Fine-Tuned QLoRA Generator (Llama 3 8B Instruct)  
-> **Interface**: Interactive Gradio Chat GUI  
+> **Project by:** Shaheen, MS-AI and Intelligent Systems, Atlas University, Turkey.
+> **Custom LLMs & RAG:** A Retrieval-Augmented Generation (RAG) Project.
+> **Architecture**: Modular RAG (Sentence-Transformers Vector Index) + Fine-Tuned QLoRA Generator (Llama 3 8B Instruct).
+> **Interface**: Interactive Gradio Chat GUI.
 
 ---
 
